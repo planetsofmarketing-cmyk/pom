@@ -13,7 +13,7 @@ const testimonials = [
   },
   {
     quote: 'Planets of Marketing helped us reach more farmers with our products and machinery. Their SEO, YouTube, social media, and influencer marketing built a stronger audience and made our brand more visible.',
-    name: 'Chetan Kimothi',
+    name: 'Nikhil Kumar',
     role: 'Chief Marketing Officer, AgroVista',
     rating: 5,
     planet: '🔵',
